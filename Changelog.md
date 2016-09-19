@@ -1,3 +1,15 @@
+## 1.1.0
+
+Droopy has been rewritten as a mobile-first CSS framework and has had all of its classes renamed to loosely follow Bootstrap conventions. The JavaScript portion of Droopy has renamed intact.
+
+**New**
+
+- tbd
+
+**Changes**
+
+- tbd
+
 ## 1.0.1
 
 **New**
