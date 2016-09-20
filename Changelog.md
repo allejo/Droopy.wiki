@@ -4,11 +4,15 @@ Droopy has been rewritten as a mobile-first CSS framework and has had all of its
 
 **New**
 
-- tbd
+- `<input>` fields are now styled as part of the new `.droopy-form-group` class
 
 **Changes**
 
 - tbd
+
+**Fixes**
+
+- Both `<button>` and submit buttons have their border removed in to keep a consistent style with the `.droopy-btn` class
 
 ## 1.0.1
 
