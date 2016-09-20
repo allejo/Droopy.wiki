@@ -5,10 +5,19 @@ Droopy has been rewritten as a mobile-first CSS framework and has had all of its
 **New**
 
 - `<input>` fields are now styled as part of the new `.droopy-form-group` class
+- `.droopy-reset-*` classes have been added to reset any offset that may have been set through the `.droopy-offset-*` classes
+- `.droopy-col-<breakpoint>` classes have been added with no specified width to allow for these elements to float automatically
+- `.droopy-pull-<breakpoint>-<left|right>` classes have been added to float an element a certain direction based on the breakpoint
+- New alignment classes have been introduced for elements with `display: block`:
+    - `.droopy-margin-<breakpoint>-<left|center|right>`
+    - `.droopy-margin-<left|center|right>` are aliases for `.droopy-margin-xs-<left|center|right>`, respectively
+- New classes have been added to images to style them as a circle, rounded rectangle, or thumbnail
+    - `.droopy-img-<rounded|circle|thumbnail>`
+- New `.droopy-img-fluid` class has been added to ensure an image will resize with respect to its parent
 
 **Changes**
 
-- tbd
+- The `.droopy-media-object` and `.droopy-album-text` have been removed from Droopy
 
 **Fixes**
 
